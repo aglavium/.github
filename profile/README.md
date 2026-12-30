@@ -21,5 +21,6 @@ Aglavium is currently in early development.
 ## Links
 
 - [Website](https://aglavium.dev)
-- [GitHub](https://github.com/aglavium)
+- [GitHub](https://github.com/aglavium/aglavium)
+- [Discord](https://discord.gg/mFz5axXntv)
 - [Contact](mailto:contact@aglavium.dev)
